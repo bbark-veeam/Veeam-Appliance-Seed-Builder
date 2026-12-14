@@ -1,6 +1,6 @@
 @{
     RootModule           = 'Appliance.Seed.psm1'
-    ModuleVersion        = '1.0.0'
+    ModuleVersion        = '1.0.1'
     GUID                 = '6f0b5d8e-3c1a-4e7b-9a52-2d8f4c1e7a90'
     Author               = 'Veeam Appliance Seed Builder'
     Description          = 'Generates validated cloud-init seeds for Veeam 13.2 appliances from a fleet profile and manifest.'

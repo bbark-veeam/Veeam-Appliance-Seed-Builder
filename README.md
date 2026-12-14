@@ -76,8 +76,11 @@ project's GitHub Actions release workflow, not swapped), each release carries a 
 build-provenance attestation. Verify it with the GitHub CLI ([`gh`](https://cli.github.com/)):
 
 ```powershell
-gh attestation verify .\Veeam-Appliance-Seed-Builder-<version>.zip --repo bbark-veeam/Appliance-Seed-Builder
+gh attestation verify .\Veeam-Appliance-Seed-Builder-<version>.zip --repo bbark-veeam/Veeam-Appliance-Seed-Builder
 ```
+
+v1.0.0 was signed before the repository was renamed from `Appliance-Seed-Builder`; verify it
+with `--repo bbark-veeam/Appliance-Seed-Builder`.
 
 Then right-click the zip, **Properties**, tick **Unblock**, and extract it to a local folder
 (not a network share).
