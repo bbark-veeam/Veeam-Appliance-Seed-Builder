@@ -2,6 +2,19 @@
 
 Current version: see `VERSION`. Newest changes first.
 
+## Repository rename (v1.0.1)
+- **Why this release: the GitHub repository was renamed.** It is now
+  `bbark-veeam/Veeam-Appliance-Seed-Builder` (was `Appliance-Seed-Builder`). A release's
+  provenance attestation records the repository name it was signed under, so v1.0.0 only
+  verifies against the old name. v1.0.1 is the same kit signed under the new name, so the
+  verify command in the README works as written:
+  ```powershell
+  gh attestation verify .\Veeam-Appliance-Seed-Builder-1.0.1.zip --repo bbark-veeam/Veeam-Appliance-Seed-Builder
+  ```
+  To verify v1.0.0, use `--repo bbark-veeam/Appliance-Seed-Builder`.
+- **No functional changes.** Seeds, the GUI and the module behave exactly as in v1.0.0; only
+  the version number changes.
+
 ## First release (v1.0.0)
 - **Unattended deployment of Veeam 13.2+ appliances from the stock ISO.** The Seed Builder
   makes one seed ISO per appliance; boot the stock VIA or VSA ISO with the seed in a second CD
